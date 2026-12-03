@@ -3,62 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dev.Studio.Rt — تطبيقات أندرويد</title>
-<meta name="description" content="Dev.Studio.Rt: تطبيقات أندرويد مفيدة وبسيطة.">
-<style>
-  body { margin:0; background:#0A0E14; color:#E8F1FA; font-family:Tahoma, Arial, sans-serif; line-height:1.8; }
-  main { max-width:760px; margin:0 auto; padding:40px 16px; }
-  h1 { color:#00E5FF; margin-bottom:0; }
-  .sub { color:#9FB3C8; margin-top:4px; }
-  .app { background:#121A24; border-radius:14px; padding:14px 18px; margin:12px 0; }
-  .app b { font-size:1.1em; }
-  .app p { margin:4px 0; color:#B8C7D6; font-size:.95em; }
-  a { color:#00E5FF; }
-  footer { margin-top:32px; color:#6F8296; font-size:.9em; }
-</style>
+<title>Dev.Studio.Rt — تطبيقات أندرويد مفيدة وبسيطة</title>
+<meta name="description" content="Dev.Studio.Rt: استوديو مستقل لتطوير تطبيقات أندرويد مفيدة وبسيطة — إنذار سرقة الهاتف، KeyRank، تلقيح الأطفال، صوتي، وفحص السيارة OBD2، ومتقن.">
+<meta name="theme-color" content="#070B12">
+<link rel="canonical" href="https://appsnextgen.com/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dev.Studio.Rt">
+<meta property="og:title" content="Dev.Studio.Rt — تطبيقات أندرويد مفيدة وبسيطة">
+<meta property="og:description" content="تطبيقات أندرويد خفيفة، سهلة، وكتحترم الخصوصية ديالك.">
+<meta property="og:url" content="https://appsnextgen.com/">
+<meta property="og:image" content="https://appsnextgen.com/assets/icons/anti-theft.png">
+<meta property="og:locale" content="ar_MA">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Dev.Studio.Rt",
+  "url": "https://appsnextgen.com/",
+  "logo": "https://appsnextgen.com/assets/favicon.svg",
+  "email": "dev.studio.rt@gmail.com"
+}
+</script>
 </head>
 <body>
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="/" aria-label="Dev.Studio.Rt">
+      <span class="brand-mark">DS</span>
+      <span>Dev.Studio.Rt <small>· Android apps</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة">
+      <a href="#apps">التطبيقات</a>
+      <a href="#values">مبادئنا</a>
+      <a class="nav-cta" href="#contact">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <h1>Dev.Studio.Rt</h1>
-  <p class="sub">تطبيقات أندرويد مفيدة وبسيطة · Applications Android utiles et simples</p>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> استوديو مستقل لتطوير تطبيقات أندرويد</span>
+        <h1>تطبيقات <span class="grad">مفيدة وبسيطة</span><br>كتسهّل حياتك اليومية</h1>
+        <p class="lead">كنصاوبو تطبيقات أندرويد خفيفة، سهلة الاستعمال، وكتحترم الخصوصية ديالك — من حماية الهاتف حتى صحة الطفل وفحص السيارة.</p>
+        <p class="lead-fr" lang="fr">Applications Android utiles, simples et respectueuses de votre vie privée.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apps">
+            اكتشف التطبيقات
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:dev.studio.rt@gmail.com">dev.studio.rt@gmail.com</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>تطبيقات</span></div>
+          <div class="stat"><b>3</b><span>على Google Play</span></div>
+          <div class="stat"><b>AR · FR · EN</b><span>سياسات خصوصية واضحة</span></div>
+        </div>
+      </div>
+      <div class="hero-icons" aria-hidden="true">
+        <img src="/assets/icons/anti-theft.png" alt="" width="192" height="192">
+        <img src="/assets/icons/keyrank.png" alt="" width="192" height="192">
+        <img src="/assets/icons/tifli.png" alt="" width="192" height="192">
+        <img src="/assets/icons/sawti.png" alt="" width="192" height="192">
+        <img src="/assets/icons/fahs-sayara.png" alt="" width="192" height="192">
+        <img src="/assets/icons/mutqin.svg" alt="" width="192" height="192">
+      </div>
+    </div>
+  </section>
 
-  <div class="app">
-    <b>إنذار سرقة الهاتف والشاحن</b>
-    <p>إنذار قوي إلا شي واحد حيّد الشاحن ولا حرّك الهاتف.</p>
-    <a href="https://play.google.com/store/apps/details?id=com.devstudiort.antitheft">Google Play</a> · <a href="/anti-theft/privacy.html">سياسة الخصوصية</a>
-  </div>
+  <!-- Apps -->
+  <section class="block" id="apps">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">التطبيقات ديالنا</span>
+        <h2>كل تطبيق كيحل مشكل حقيقي</h2>
+        <p>مجانية، خفيفة على الهاتف، ومع سياسة خصوصية واضحة لكل واحد فيهم.</p>
+      </div>
 
-  <div class="app">
-    <b>KeyRank: Keyword Planner SEO</b>
-    <p>Keyword ideas and search estimates for Google, YouTube and more.</p>
-    <a href="https://play.google.com/store/apps/details?id=com.keyrank.planner">Google Play</a> · <a href="/keyrank/privacy.html">Privacy policy</a>
-  </div>
+      <div class="apps">
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/anti-theft.png" alt="أيقونة إنذار سرقة الهاتف" width="68" height="68" loading="lazy">
+            <div>
+              <h3>إنذار سرقة الهاتف والشاحن</h3>
+              <span class="cat">أمان · Anti-Theft Alarm</span>
+            </div>
+          </div>
+          <p>إنذار قوي إلا شي واحد حيّد الشاحن ولا حرّك الهاتف. مع رمز PIN والبصمة باش توقفو غير نتا.</p>
+          <div class="tags"><span class="tag">الحركة</span><span class="tag">الشاحن</span><span class="tag">PIN + بصمة</span></div>
+          <div class="app-actions">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.devstudiort.antitheft" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#22D3EE" d="M4 2.8v18.4c0 .7.8 1.2 1.4.8l15.3-9.2c.6-.4.6-1.2 0-1.6L5.4 2c-.6-.4-1.4.1-1.4.8z"/></svg>
+              Google Play
+            </a>
+            <a class="privacy-link" href="/anti-theft/privacy.html">سياسة الخصوصية</a>
+          </div>
+        </article>
 
-  <div class="app">
-    <b>تلقيح الأطفال: تطعيمات الرضيع</b>
-    <p>دفتر التلقيح ومنحنيات النمو للطفل.</p>
-    <a href="https://play.google.com/store/apps/details?id=com.vaccinbebe.carnet">Google Play</a> · <a href="/tifli/privacy.html">سياسة الخصوصية</a>
-  </div>
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/keyrank.png" alt="KeyRank icon" width="68" height="68" loading="lazy">
+            <div>
+              <h3>KeyRank: Keyword Planner SEO</h3>
+              <span class="cat">أدوات · SEO</span>
+            </div>
+          </div>
+          <p>أفكار الكلمات المفتاحية وتقديرات البحث لـ Google وYouTube وغيرهم — باش تخطط المحتوى ديالك بذكاء.</p>
+          <div class="tags"><span class="tag">Google</span><span class="tag">YouTube</span><span class="tag">بلا حساب</span></div>
+          <div class="app-actions">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.keyrank.planner" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#22D3EE" d="M4 2.8v18.4c0 .7.8 1.2 1.4.8l15.3-9.2c.6-.4.6-1.2 0-1.6L5.4 2c-.6-.4-1.4.1-1.4.8z"/></svg>
+              Google Play
+            </a>
+            <a class="privacy-link" href="/keyrank/privacy.html">Privacy policy</a>
+          </div>
+        </article>
 
-  <div class="app">
-    <b>تغيير الصوت - صوتي</b>
-    <p>غيّر صوتك فالتسجيلات والفيديوهات بمؤثرات مختلفة.</p>
-    <a href="/sawti/privacy.html">سياسة الخصوصية</a>
-  </div>
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/tifli.png" alt="أيقونة تلقيح الأطفال" width="68" height="68" loading="lazy">
+            <div>
+              <h3>تلقيح الأطفال: تطعيمات الرضيع</h3>
+              <span class="cat">صحة · Vaccin Bébé</span>
+            </div>
+          </div>
+          <p>دفتر التلقيح ومنحنيات النمو للطفل، مع تذكير بمواعيد التلقيح. البيانات كتبقى فالهاتف ديالك.</p>
+          <div class="tags"><span class="tag">تذكيرات</span><span class="tag">منحنيات النمو</span><span class="tag">بلا حساب</span></div>
+          <div class="app-actions">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.vaccinbebe.carnet" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#22D3EE" d="M4 2.8v18.4c0 .7.8 1.2 1.4.8l15.3-9.2c.6-.4.6-1.2 0-1.6L5.4 2c-.6-.4-1.4.1-1.4.8z"/></svg>
+              Google Play
+            </a>
+            <a class="privacy-link" href="/tifli/privacy.html">سياسة الخصوصية</a>
+          </div>
+        </article>
 
-  <div class="app">
-    <b>فحص السيارة: أعطال OBD2</b>
-    <p>قراءة أعطال السيارة بجهاز ELM327 عبر البلوتوث.</p>
-    <a href="/fahs-sayara/privacy.html">سياسة الخصوصية</a>
-  </div>
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/sawti.png" alt="أيقونة صوتي" width="68" height="68" loading="lazy">
+            <div>
+              <h3>تغيير الصوت - صوتي</h3>
+              <span class="cat">ترفيه · Voice Changer</span>
+            </div>
+          </div>
+          <p>غيّر صوتك فالتسجيلات والفيديوهات بمؤثرات مختلفة. كلشي كيتعالج داخل الهاتف.</p>
+          <div class="tags"><span class="tag">مؤثرات صوتية</span><span class="tag">فيديو</span><span class="tag">داخل الهاتف</span></div>
+          <div class="app-actions">
+            <span class="soon">قريباً على Google Play</span>
+            <a class="privacy-link" href="/sawti/privacy.html">سياسة الخصوصية</a>
+          </div>
+        </article>
 
-  <div class="app">
-    <b>متقن: محاكي اختبار القدرات</b>
-    <p>تدرّب على اختبار القدرات لفظي وكمي، مع الشرح واختبارات تجريبية.</p>
-    <a href="/mutqin/privacy.html">سياسة الخصوصية</a>
-  </div>
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/fahs-sayara.png" alt="أيقونة فحص السيارة OBD2" width="68" height="68" loading="lazy">
+            <div>
+              <h3>فحص السيارة: أعطال OBD2</h3>
+              <span class="cat">سيارات · Car Check</span>
+            </div>
+          </div>
+          <p>قراءة أعطال السيارة بجهاز ELM327 عبر البلوتوث، مع شرح الأكواد بلا إنترنت.</p>
+          <div class="tags"><span class="tag">ELM327</span><span class="tag">Bluetooth</span><span class="tag">شرح الأكواد</span></div>
+          <div class="app-actions">
+            <span class="soon">قريباً على Google Play</span>
+            <a class="privacy-link" href="/fahs-sayara/privacy.html">سياسة الخصوصية</a>
+          </div>
+        </article>
 
-  <footer>للتواصل: <a href="mailto:dev.studio.rt@gmail.com">dev.studio.rt@gmail.com</a> · © 2026 Dev.Studio.Rt</footer>
+        <article class="app">
+          <div class="app-top">
+            <img src="/assets/icons/mutqin.svg" alt="أيقونة متقن" width="68" height="68" loading="lazy">
+            <div>
+              <h3>متقن: محاكي اختبار القدرات</h3>
+              <span class="cat">تعليم · Mutqin Qudurat</span>
+            </div>
+          </div>
+          <p>تدرّب على اختبار القدرات لفظي وكمي، مع الشرح واختبارات تجريبية. التقدّم ديالك كيتحفظ فالهاتف.</p>
+          <div class="tags"><span class="tag">لفظي</span><span class="tag">كمي</span><span class="tag">اختبارات تجريبية</span></div>
+          <div class="app-actions">
+            <span class="soon">قريباً على Google Play</span>
+            <a class="privacy-link" href="/mutqin/privacy.html">سياسة الخصوصية</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="block" id="values">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">مبادئنا</span>
+        <h2>كيفاش كنخدمو</h2>
+        <p>نفس القواعد فكل تطبيق كنصاوبوه.</p>
+      </div>
+      <div class="values">
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>الخصوصية أولاً</h3>
+          <p>بلا حسابات، والبيانات ديالك كتبقى فالهاتف قدر الإمكان. كل تطبيق عندو سياسة خصوصية مفصّلة.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          <h3>خفيفة وسريعة</h3>
+          <p>تطبيقات خفيفة على الهاتف، بواجهة واضحة، وبزاف ديال الميزات كتخدم مباشرة داخل الجهاز.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
+          <h3>بلغتك</h3>
+          <p>مصممة للمستعمل فالمغرب والعالم العربي، مع سياسات خصوصية بالعربية والفرنسية والإنجليزية.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>كنسمعو ليك</h3>
+          <p>عندك فكرة ولا مشكل؟ كنجاوبو على الإيميلات وكنحسّنو التطبيقات على حساب الملاحظات ديالكم.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <h2>عندك سؤال ولا اقتراح؟</h2>
+          <p>صيفط لينا إيميل وغادي نجاوبوك فأقرب وقت. · <span lang="fr">Contactez-nous par e-mail.</span></p>
+        </div>
+        <a class="btn btn-primary" href="mailto:dev.studio.rt@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          dev.studio.rt@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="container">
+    <span>© 2026 Dev.Studio.Rt · appsnextgen.com</span>
+    <nav aria-label="سياسات الخصوصية">
+      <a href="/anti-theft/privacy.html">إنذار السرقة</a>
+      <a href="/keyrank/privacy.html">KeyRank</a>
+      <a href="/tifli/privacy.html">تلقيح الأطفال</a>
+      <a href="/sawti/privacy.html">صوتي</a>
+      <a href="/fahs-sayara/privacy.html">فحص السيارة</a>
+      <a href="/mutqin/privacy.html">متقن</a>
+    </nav>
+  </div>
+</footer>
+
 </body>
 </html>
