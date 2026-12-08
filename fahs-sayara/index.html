@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فحص السيارة بالجوال: تطبيق كشف أعطال السيارة وشرح أكواد OBD2</title>
+<meta name="description" content="تطبيق فحص السيارة بالجوال مع جهاز ELM327 بلوتوث: قراءة رموز أعطال السيارات ومسحها، شرح 1700 كود OBD2 بالعربية مثل P0420، ولمبات الطبلون ومعانيها، بدون إنترنت.">
+<meta name="theme-color" content="#070B12">
+<link rel="canonical" href="https://appsnextgen.com/fahs-sayara/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dev.Studio.Rt">
+<meta property="og:title" content="فحص السيارة بالجوال: تطبيق كشف أعطال السيارة وشرح أكواد OBD2">
+<meta property="og:description" content="تطبيق فحص السيارة بالجوال مع جهاز ELM327 بلوتوث: قراءة رموز أعطال السيارات ومسحها، شرح 1700 كود OBD2 بالعربية مثل P0420، ولمبات الطبلون ومعانيها، بدون إنترنت.">
+<meta property="og:url" content="https://appsnextgen.com/fahs-sayara/">
+<meta property="og:image" content="https://appsnextgen.com/assets/shots/fahs-sayara/feature.jpg">
+<meta property="og:locale" content="ar_MA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "فحص السيارة: أعطال OBD2",
+ "alternateName": [
+  "Car Check OBD2: Fault Scanner"
+ ],
+ "operatingSystem": "Android",
+ "applicationCategory": "UtilitiesApplication",
+ "description": "تطبيق فحص السيارة بالجوال مع جهاز ELM327 بلوتوث: قراءة رموز أعطال السيارات ومسحها، شرح 1700 كود OBD2 بالعربية مثل P0420، ولمبات الطبلون ومعانيها، بدون إنترنت.",
+ "url": "https://appsnextgen.com/fahs-sayara/",
+ "image": "https://appsnextgen.com/assets/icons/fahs-sayara.png",
+ "inLanguage": [
+  "ar",
+  "en"
+ ],
+ "screenshot": [
+  "https://appsnextgen.com/assets/shots/fahs-sayara/1.webp",
+  "https://appsnextgen.com/assets/shots/fahs-sayara/2.webp",
+  "https://appsnextgen.com/assets/shots/fahs-sayara/3.webp",
+  "https://appsnextgen.com/assets/shots/fahs-sayara/4.webp",
+  "https://appsnextgen.com/assets/shots/fahs-sayara/5.webp",
+  "https://appsnextgen.com/assets/shots/fahs-sayara/6.webp"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "Dev.Studio.Rt",
+  "url": "https://appsnextgen.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "هل يمكن فحص السيارة بالجوال بدون جهاز؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "قراءة الأعطال من كمبيوتر السيارة تحتاج جهاز ELM327 OBD2 بلوتوث. لكن شرح الأكواد ولمبات الطبلون يعمل بدون جهاز: اكتب الكود الذي أعطاك إياه الميكانيكي."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ما معنى كود عطل P0420؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "يعني أن كفاءة المحوّل الحفاز (الكتلايزر) في الضفة 1 أقل من الحد المطلوب. التطبيق يشرح أسبابه المحتملة مثل حساس الأكسجين أو الكتلايزر، وخطوات الفحص."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل التطبيق يعمل مع جهاز ELM327 واي فاي؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "حالياً يدعم أجهزة ELM327 بلوتوث العادي فقط. أجهزة Wi-Fi وBluetooth LE غير مدعومة بعد."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل يمكن مسح الأعطال وإطفاء لمبة المحرك؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "نعم، بعد إصلاح السبب يمكنك مسح الأعطال من التطبيق. إذا بقي العطل ستعود اللمبة للإضاءة."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل الشرح يعمل بدون إنترنت؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "نعم، قاعدة الأكواد ولمبات الطبلون والأسئلة كلها داخل التطبيق."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Dev.Studio.Rt",
+   "item": "https://appsnextgen.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "فحص السيارة: أعطال OBD2",
+   "item": "https://appsnextgen.com/fahs-sayara/"
+  }
+ ]
+}
+</script>
+</head>
+<body class="app-page">
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="/" aria-label="Dev.Studio.Rt">
+      <span class="brand-mark">DS</span>
+      <span>Dev.Studio.Rt <small>· Android apps</small></span>
+    </a>
+    <nav class="nav" aria-label="menu">
+      <a href="/#apps">التطبيقات</a>
+      <a class="nav-cta" href="mailto:dev.studio.rt@gmail.com">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="app-hero">
+    <div class="container">
+      <div class="crumb"><a href="/">Dev.Studio.Rt</a> / <a href="/#apps">التطبيقات</a> / فحص السيارة OBD2</div>
+      <div class="app-id">
+        <img src="/assets/icons/fahs-sayara.png" alt="أيقونة تطبيق فحص السيارة أعطال OBD2" width="112" height="112">
+        <div>
+          <h1>فحص السيارة: كشف أعطال السيارة وشرح أكواد OBD2</h1>
+          <div class="sub">Car Check OBD2 · سيارات · أندرويد</div>
+        </div>
+      </div>
+      <p class="lead">أضاءت <strong>لمبة المحرك</strong> في الطبلون؟ اربط جهاز <strong>ELM327</strong> بلوتوث في مأخذ OBD2، واضغط «قراءة الأعطال»: يقرأ التطبيق كمبيوتر السيارة ويشرح كل <strong>كود عطل</strong> بالعربية، مع الأسباب وخطوات الإصلاح ودرجة الخطورة.</p>
+      <ul class="facts"><li>مجاني</li><li>أندرويد</li><li>~1700 كود</li><li>88 ماركة</li><li>الشرح بدون نت</li></ul>
+      <div class="hero-actions">
+        <span class="soon">قريباً على Google Play</span>
+        <a class="btn btn-ghost" href="/fahs-sayara/privacy.html">سياسة الخصوصية</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:48px;padding-bottom:24px" aria-labelledby="shots-h">
+    <div class="container">
+      <h2 id="shots-h" class="kicker" style="font-size:15px;margin:0 0 14px">صور من داخل التطبيق</h2>
+      <div class="shots">
+      <figure><img src="/assets/shots/fahs-sayara/1.webp" alt="تطبيق فحص السيارة: البحث عن معنى كود عطل السيارة" width="540" height="960" loading="eager"><figcaption>قرابة 1700 كود</figcaption></figure>
+      <figure><img src="/assets/shots/fahs-sayara/2.webp" alt="فحص السيارة بالجوال عبر جهاز ELM327 بلوتوث وقراءة الأعطال" width="540" height="960" loading="eager"><figcaption>افحص سيارتك بالهاتف</figcaption></figure>
+      <figure><img src="/assets/shots/fahs-sayara/3.webp" alt="شرح كود عطل P0420 بالعربية مع الأسباب وخطوات الإصلاح" width="540" height="960" loading="lazy"><figcaption>كل كود مشروح بالعربية</figcaption></figure>
+      <figure><img src="/assets/shots/fahs-sayara/4.webp" alt="بيانات المحرك المباشرة: الدوران والحرارة وجهد البطارية" width="540" height="960" loading="lazy"><figcaption>بيانات المحرك مباشرة</figcaption></figure>
+      <figure><img src="/assets/shots/fahs-sayara/5.webp" alt="لمبات الطبلون ومعانيها في السيارة" width="540" height="960" loading="lazy"><figcaption>لمبات الطابلو</figcaption></figure>
+      <figure><img src="/assets/shots/fahs-sayara/6.webp" alt="88 ماركة و533 موديل لاختيار سيارتك" width="540" height="960" loading="lazy"><figcaption>88 ماركة و533 موديلاً</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="block" style="padding-top:24px">
+    <div class="container">
+      <article class="article">
+
+        <h2>فحص السيارة بالجوال بدل زيارة الميكانيكي لكل لمبة</h2>
+        <p>كل سيارة حديثة فيها كمبيوتر يسجّل الأعطال بأكواد مثل P0300 أو P0171. <strong>جهاز فحص السيارة بالجوال</strong> من نوع ELM327 OBD2 يوصل هذا الكمبيوتر بهاتفك، وتطبيق <strong>فحص السيارة</strong> يترجم الأكواد إلى كلام واضح بالعربية. هكذا تعرف ماذا يحدث في سيارتك قبل أن تدفع ثمن أي إصلاح.</p>
+
+        <h2>ماذا يقدّم تطبيق فحص أعطال السيارة؟</h2>
+        <div class="feature-grid">
+          <div><h3>🔧 قراءة الأعطال ومسحها</h3><p>الأعطال المؤكدة والمعلّقة والدائمة، حالة لمبة فحص المحرك، ومسح الأعطال بعد الإصلاح.</p></div>
+          <div><h3>📈 بيانات مباشرة</h3><p>الدوران، السرعة، حرارة المحرك، جهد البطارية، حمل المحرك، الخانق ومستوى الوقود.</p></div>
+          <div><h3>📖 ~1700 كود مشروح</h3><p>المحرك (P)، الهيكل السفلي (C)، الجسم (B)، والشبكة (U)، بالعربية والإنجليزية.</p></div>
+          <div><h3>🚗 88 ماركة</h3><p>533 موديلاً: اختر سيارتك واطلع على الأعطال المناسبة لنوع محركها.</p></div>
+        </div>
+
+        <h2>رموز أعطال السيارات وشرحها بالعربية</h2>
+        <p>لكل كود في التطبيق: المعنى، الأعراض، الأسباب المحتملة، خطوات الإصلاح، ودرجة الخطورة بالألوان (أخضر، برتقالي، أحمر)، وهل يمكنك متابعة القيادة. تجد <strong>شرح أكواد أعطال السيارات</strong> الأكثر شيوعاً مثل:</p>
+        <ul>
+          <li><strong>كود عطل P0420</strong>: كفاءة نظام الكتلايزر (المحوّل الحفاز) أقل من المطلوب.</li>
+          <li><strong>كود عطل P0300</strong>: احتراق غير منتظم (missfire) في عدة أسطوانات، و<strong>P0301</strong> في الأسطوانة الأولى.</li>
+          <li><strong>كود عطل P0171</strong>: خليط الهواء والوقود فقير جداً.</li>
+          <li><strong>P0340</strong> حساس عمود الكامات، و<strong>P0700</strong> عطل في نظام ناقل الحركة الأوتوماتيك.</li>
+        </ul>
+        <p>بدون جهاز؟ إذا أعطاك الميكانيكي أو أي OBD2 scanner كوداً، اكتبه في البحث لتعرف معناه فوراً، حتى بدون إنترنت.</p>
+
+        <h2>لمبات الطبلون ومعانيها</h2>
+        <p>لمبة المحرك الصفراء، لمبة الزيت، الحرارة، البطارية، الفرامل… التطبيق يشرح <strong>لمبات الطبلون ومعانيها</strong>: ماذا تعني كل لمبة في الطابلو وماذا تفعل عندما تضيء، ومتى يجب أن تتوقف فوراً. ومعه 100 سؤال وجواب عن أعطال السيارات وصيانتها: المحرك، الزيت، البطارية، الفيتيس، الديزل وFAP وEGR، المكيّف وغيرها.</p>
+
+        <h2>أي جهاز فحص السيارة OBD2 تحتاج؟</h2>
+        <p>التطبيق يعمل مع أجهزة <strong>ELM327 Bluetooth</strong> العادية، وهي الأكثر انتشاراً والأرخص (مثل ELM327 v1.5). أجهزة Wi-Fi وBluetooth LE غير مدعومة حالياً. يقرأ أعطال المحرك والانبعاثات العامة لكل السيارات التي فيها مأخذ OBD2 (أغلب السيارات بعد 2001 للبنزين و2004 للديزل في أوروبا)، أما أنظمة ABS والوسادة الهوائية فتحتاج غالباً جهازاً متخصصاً.</p>
+        <p class="note">المعلومات عامة للمساعدة على الفهم. افحص السيارة جيداً أو استشر ميكانيكياً قبل تغيير أي قطعة.</p>
+
+        <h2>أسئلة شائعة</h2>
+        <div class="faq">
+        <details><summary>هل يمكن فحص السيارة بالجوال بدون جهاز؟</summary><p>قراءة الأعطال من كمبيوتر السيارة تحتاج جهاز ELM327 OBD2 بلوتوث. لكن شرح الأكواد ولمبات الطبلون يعمل بدون جهاز: اكتب الكود الذي أعطاك إياه الميكانيكي.</p></details>
+        <details><summary>ما معنى كود عطل P0420؟</summary><p>يعني أن كفاءة المحوّل الحفاز (الكتلايزر) في الضفة 1 أقل من الحد المطلوب. التطبيق يشرح أسبابه المحتملة مثل حساس الأكسجين أو الكتلايزر، وخطوات الفحص.</p></details>
+        <details><summary>هل التطبيق يعمل مع جهاز ELM327 واي فاي؟</summary><p>حالياً يدعم أجهزة ELM327 بلوتوث العادي فقط. أجهزة Wi-Fi وBluetooth LE غير مدعومة بعد.</p></details>
+        <details><summary>هل يمكن مسح الأعطال وإطفاء لمبة المحرك؟</summary><p>نعم، بعد إصلاح السبب يمكنك مسح الأعطال من التطبيق. إذا بقي العطل ستعود اللمبة للإضاءة.</p></details>
+        <details><summary>هل الشرح يعمل بدون إنترنت؟</summary><p>نعم، قاعدة الأكواد ولمبات الطبلون والأسئلة كلها داخل التطبيق.</p></details>
+        </div>
+
+        <div class="alt-lang" lang="en">
+          <h2>Car Check OBD2: car diagnostics app with ELM327</h2>
+          <p>Car Check turns a Bluetooth <strong>ELM327 OBD2 scanner</strong> into a full car diagnostics app. Read and clear engine fault codes, check the check engine light, watch live engine data, and look up about 1,700 OBD2 codes such as <strong>P0420</strong> with causes and repair steps, in English and Arabic. Includes dashboard warning lights explained and 88 car makes. Code lookup works offline.</p>
+        </div>
+
+        <div class="cta-band">
+          <b>التطبيق قريباً على Google Play — تابعنا</b>
+          <div class="hero-actions"><span class="soon">قريباً على Google Play</span>
+        <a class="btn btn-ghost" href="/fahs-sayara/privacy.html">سياسة الخصوصية</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <h2 class="kicker" style="font-size:15px;margin:0 0 16px">تطبيقات أخرى من Dev.Studio.Rt</h2>
+      <nav class="more-apps" aria-label="تطبيقات أخرى من Dev.Studio.Rt">
+        <a href="/anti-theft/"><img src="/assets/icons/anti-theft.png" alt="" width="40" height="40" loading="lazy">إنذار سرقة الهاتف</a>
+        <a href="/keyrank/"><img src="/assets/icons/keyrank.png" alt="" width="40" height="40" loading="lazy">KeyRank</a>
+        <a href="/tifli/"><img src="/assets/icons/tifli.png" alt="" width="40" height="40" loading="lazy">تلقيح الأطفال</a>
+        <a href="/sawti/"><img src="/assets/icons/sawti.png" alt="" width="40" height="40" loading="lazy">صوتي: تغيير الصوت</a>
+        <a href="/mutqin/"><img src="/assets/icons/mutqin.png" alt="" width="40" height="40" loading="lazy">متقن قدرات</a>
+        <a href="/learn-trading/"><img src="/assets/icons/trading-debutant-view.png" alt="" width="40" height="40" loading="lazy">Trading Debutant View</a>
+        <a href="/awqat-salah/"><img src="/assets/icons/awqat-salah.png" alt="" width="40" height="40" loading="lazy">اوقات الصلاة في السعودية</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <span>© 2026 Dev.Studio.Rt · appsnextgen.com</span>
+    <nav aria-label="links">
+      <a href="/">الرئيسية</a>
+      <a href="/fahs-sayara/privacy.html">سياسة الخصوصية</a>
+      <a href="mailto:dev.studio.rt@gmail.com">dev.studio.rt@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
