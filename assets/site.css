@@ -57,6 +57,12 @@ a:hover { text-decoration: underline; }
 .nav a:hover { color: var(--text); background: rgba(255, 255, 255, .05); text-decoration: none; }
 .nav .nav-cta { color: #04121A; background: var(--accent); font-weight: 600; }
 .nav .nav-cta:hover { background: #67E8F9; color: #04121A; }
+.top-social { display: flex; align-items: center; gap: 2px; margin-inline: 4px; }
+.nav .top-social a { display: inline-flex; padding: 8px; }
+.top-social svg { width: 20px; height: 20px; display: block; }
+[data-brand="youtube"] svg { color: #FF0000; }
+[data-brand="facebook"] svg { color: #1877F2; }
+[data-brand="instagram"] svg { color: #E4405F; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -210,6 +216,9 @@ section.block + section.block { border-top: 1px solid var(--line); }
 }
 @media (max-width: 640px) {
   .nav a:not(.nav-cta) { display: none; }
+  .nav .top-social a { display: inline-flex; padding: 6px; }
+  .top-social { margin-inline: 0; }
+  .nav .nav-cta { white-space: nowrap; padding: 8px 10px; font-size: 14px; }
   .brand small { display: none; }
   section.block { padding: 64px 0; }
   .apps { grid-template-columns: 1fr; }
